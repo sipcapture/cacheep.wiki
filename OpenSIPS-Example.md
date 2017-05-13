@@ -1,6 +1,6 @@
 # OpenSIPS 
 
-First we check $si (source ip) to check if the destination is blocked. If so, we respond with SIP 403 and perform statistics update. If not blocked, we check $ua and if it’s friendly scanner we block it using the rest api
+First we check $si (source ip) to check if the destination is blocked using cacheep/REST API query. If so, we respond with SIP 403 and update statistics. If destination is not blocked, we optionally check ```$ua``` and if it’s friendly scanner we block it using caceep/REST API
 
 ### Modules:
 * loadmodule "rest_client.so"
