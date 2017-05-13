@@ -13,3 +13,20 @@ Cacheep is a potentially harmful tool built around an [LRU-CACHE](https://www.np
 * [Kamailio](https://github.com/sipcapture/cacheep/wiki/Kamailio-Example)
 * [Freeswitch](https://github.com/sipcapture/cacheep/wiki/Freeswitch-Example)
 * [Asterisk](https://github.com/sipcapture/cacheep/wiki/Asterisk-Example)
+
+## Join US
+We want to make this project as useful and comprehensive as possible! Are you a:
+
+* Developer? 		
+    * We need your expertise and ideas to make this baby fly high.
+* Architect? 			
+    * We need your help to scale this idea beyond the horizon
+* Security Expert? 		
+    * Let’s make this unbreakable and keep it unpoisoned
+* Operator? 			
+    * We need your support and backing to empower this ecosystem
+* OSS Politician? 		
+    * Help us by making this initiative known to potential Angel backers.
+* Not a Technical guy? 	
+    * We’ll need help with arranging, coordinating, documenting.
+
