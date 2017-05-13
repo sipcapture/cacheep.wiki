@@ -3,9 +3,9 @@
 First we check $si (source ip) to check if the destination is blocked. If so, we respond with SIP 403 and perform statistics update. If not blocked, we check $ua and if it’s friendly scanner we block it using the rest api
 
 ### Modules:
-loadmodule "rest_client.so"
-loadmodule "enum.so" #In case ENUM block
-loadmodule "json.so"
+* loadmodule "rest_client.so"
+* loadmodule "enum.so" #In case ENUM block
+* loadmodule "json.so"
 
 
 ### REST Example
