@@ -3,10 +3,10 @@
 We perform a lookup to our dns/cacheep if the destination is blocked. If the IP is an offender and non yet blocked we can do so using an http async query.
 
 ## Modules
-loadmodule "ipops.so" #DNS lookup
-loadmodule "http_async_client.so" #API
-loadmodule "geoip.so" #Lookup for banned IP
-loadmodule "statsd.so #Statistics
+* loadmodule "ipops.so" #DNS lookup
+* loadmodule "http_async_client.so" #API
+* loadmodule "geoip.so" #Lookup for banned IP
+* loadmodule "statsd.so #Statistics
 
 
 ## ENUM Lookup Example
