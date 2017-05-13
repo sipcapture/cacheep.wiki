@@ -1,6 +1,6 @@
 # Kamailio Example
 
-We perform a lookup to our dns/cacheep if the destination is blocked. If the IP is an offender and non yet blocked we can do so using an http async query.
+Perform a lookup to cacheep/DNS socket to check if the destination is blocked. If the IP is an offender and non yet blocked we can ban it using cacheep/API docket using an http async query.
 
 ## Modules
 * loadmodule "ipops.so" #DNS lookup
