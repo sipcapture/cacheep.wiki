@@ -1,6 +1,7 @@
 * [Home](https://github.com/sipcapture/cacheep/wiki)
-* [OPTS](https://github.com/sipcapture/cacheep/Options)
+* [Options](https://github.com/sipcapture/cacheep/Options)
 * [API](https://github.com/sipcapture/cacheep/API)
+* [Usage](https://github.com/sipcapture/cacheep/Usage)
     * [OpenSIPS](https://github.com/sipcapture/cacheep/wiki/OpenSIPS-Example)
     * [Kamailio](https://github.com/sipcapture/cacheep/wiki/Kamailio-Example)
     * [Freeswitch](https://github.com/sipcapture/cacheep/wiki/Freeswitch-Example)
