@@ -7,6 +7,27 @@ First we check $si (source ip) to check if the destination is blocked using cach
 * loadmodule "enum.so" #In case ENUM block
 * loadmodule "json.so"
 
+## Generic Examples
+### REST Lookup
+```
+if (rest_get("http://127.0.0.1/api/get/$rU", "$var(reason)", "$var(ct)", "$var(rcode)")) {
+if ($var(reason) != $null) {
+        xlog("Call blocked with reason: $var(reason)\n");
+        send_reply("403", "Forbidden");
+        exit;
+}
+}
+```
+### ENUM Lookup
+```
+if( enum_query() ) {
+         # Blacklist Entry found!
+         xlog("ENUM - blacklist entry found: $rU" ) ;
+         route(kill) ;
+}
+
+```
+
 
 ### REST Example
 ```
